@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Orden</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Crear Orden</h2>
+
+    <input type="text" id="rutOrden" placeholder="RUT Cliente">
+    <button onclick="cargarDirecciones()">Cargar Direcciones</button>
+
+    <select id="direcciones"></select>
+
+    <h3>Productos</h3>
+    <div id="productos"></div>
+
+    <button onclick="crearOrden()">Crear Orden</button>
+
+    <pre id="resultado"></pre>
+
+    <script src="app.js"></script>
+    
+</body>
+</html>
